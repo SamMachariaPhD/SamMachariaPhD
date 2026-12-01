@@ -5,7 +5,7 @@
 
 - 👨‍💻 Summary of my work is available at [orcid.org/0000-0002-7326-7502](https://orcid.org/0000-0002-7326-7502).
 
-- 📝 I run [SiliconWit](https://siliconwit.com): monitoring that helps sites measure, act on and prove what their equipment does, plus open engineering lessons.
+- 📝 Check out [SiliconWit](https://siliconwit.com): monitoring that helps sites measure, act on and prove what their equipment does, plus open engineering lessons.
 
 - ⚡ Fun fact: *Science is, so far, the most reliable tool for uncovering objective truths about nature*.
 
